@@ -1,0 +1,16 @@
+main {
+    min-height: calc(100vh - 160px);
+
+.description-text {
+    /* Limita el texto a un máximo de 3 líneas */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 4.5em; /* Ajusta este valor para asegurar que 3 líneas quepan */
+}
+footer {
+    border-top: 1px solid #e5e5e5;
+    background-color: #f8f9fa; 
+}
